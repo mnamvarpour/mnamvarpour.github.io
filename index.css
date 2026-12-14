@@ -157,9 +157,10 @@ p {
 }
 
 .persi-photo {
-    width: min(100%, 560px);
+    width: min(100%, 448px);
     height: auto;
     object-fit: contain;
+    border-radius: 0;
     flex-shrink: 0;
 }
 
@@ -169,8 +170,8 @@ p {
     }
 
     .persi-photo {
-        width: 180px;
-        height: 180px;
+        width: min(100%, 448px);
+        height: auto;
         display: block;
         margin: 0 auto 10px;
     }
