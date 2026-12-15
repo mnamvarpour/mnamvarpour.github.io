@@ -150,3 +150,50 @@ p {
 @media only screen and (min-width: 768px) { 
     .avatar {width: 100%;}
   }
+
+/* Follow the visitor's OS preference without changing the default theme. */
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+    background-color: #111722;
+  }
+
+  body,
+  main {
+    background-color: #111722;
+  }
+
+  * {
+    color: #E8EDF5;
+  }
+
+  #first-row .profile-subtitle {
+    color: #A9B4C4;
+  }
+
+  a,
+  a:visited {
+    color: #9AC4FF;
+  }
+
+  a:focus-visible {
+    outline: 2px solid #9AC4FF;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    color: #111722;
+    background-color: #9AC4FF;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      scroll-behavior: auto !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
